@@ -44,6 +44,7 @@ public class OrderController {
     }
 
     // DELETE ORDER
+//    204 No Content → successful delete, no response body
     @DeleteMapping("/{orderId}")
     public ResponseEntity<Void> deleteOrder(@PathVariable Integer orderId) {
         service.deleteOrder(orderId);
